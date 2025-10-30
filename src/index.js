@@ -7,7 +7,7 @@ import uploadRoutes from "./routes/uploadRoutes.js";
 const app = express();
 
 // ✅ Always first
-app.use(cors({ origin: "*", methods: ["GET", "POST"] }));
+app.use(cors({ origin: "https://image-f.vercel.app", methods: ["GET", "POST"] }));
 app.use(express.json());
 
 // ✅ Ensure uploads folder exists
